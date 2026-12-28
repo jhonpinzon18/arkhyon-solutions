@@ -1,0 +1,108 @@
+{
+  "empresa": {
+    "nombre": "ARKHYON Solutions",
+    "whatsapp": "573225241606",
+    "whatsappVisible": "+57 322 524 1606",
+    "mensajeGeneral": "Hola ARKHYON, quiero información sobre sus servicios",
+    "correo": "contacto@arkhyonsolutions.com",
+    "ubicacion": "Villavicencio, Meta, Colombia",
+    "horario": "Lunes a sábado · 7:00 a. m. – 6:00 p. m.",
+    "instagram": "#",
+    "facebook": "#"
+  },
+
+  "servicios": [
+    {
+      "icono": "fa-solid fa-shield-halved",
+      "titulo": "Seguridad informática y soporte de software",
+      "descripcion": "Antivirus y licencias originales, eliminación de virus, mantenimiento preventivo y soporte técnico para sus equipos, en sitio o de forma remota.",
+      "precio": "A cotizar",
+      "mensaje": "Hola ARKHYON, quiero cotizar seguridad informática y soporte de software"
+    },
+    {
+      "icono": "fa-solid fa-video",
+      "titulo": "Instalación de cámaras de seguridad",
+      "descripcion": "Sistemas CCTV y cámaras IP para hogares y negocios, con visualización en tiempo real desde su celular, estén donde estén.",
+      "precio": "A cotizar",
+      "mensaje": "Hola ARKHYON, quiero cotizar la instalación de cámaras de seguridad"
+    },
+    {
+      "icono": "fa-solid fa-satellite-dish",
+      "titulo": "Instalación de internet satelital",
+      "descripcion": "Instalación y configuración de internet satelital para fincas, zonas rurales y lugares sin cobertura de operadores tradicionales.",
+      "precio": "A cotizar",
+      "mensaje": "Hola ARKHYON, quiero cotizar la instalación de internet satelital"
+    },
+    {
+      "icono": "fa-solid fa-solar-panel",
+      "titulo": "Paneles solares",
+      "descripcion": "Cotización e instalación de sistemas de energía solar para hogares y negocios, con asesoría de consumo para que su inversión rinda al máximo.",
+      "precio": "A cotizar",
+      "mensaje": "Hola ARKHYON, quiero cotizar paneles solares"
+    },
+    {
+      "icono": "fa-solid fa-code",
+      "titulo": "Creación de páginas web",
+      "descripcion": "Páginas web modernas, rápidas y adaptadas a celular para negocios y emprendedores que quieren vender más y verse profesionales.",
+      "precio": "A cotizar",
+      "mensaje": "Hola ARKHYON, quiero cotizar una página web"
+    }
+  ],
+
+  "trabajos": [
+    { "foto": "fotos/trabajo-1.jpg", "titulo": "Cámaras IP en local comercial", "lugar": "Villavicencio · Centro" },
+    { "foto": "fotos/trabajo-2.jpg", "titulo": "Sistema solar residencial", "lugar": "Restrepo, Meta" },
+    { "foto": "fotos/trabajo-3.jpg", "titulo": "Internet satelital en finca", "lugar": "Puerto López, Meta" },
+    { "foto": "fotos/trabajo-4.jpg", "titulo": "Mantenimiento de equipos", "lugar": "Oficina contable · Villavicencio" },
+    { "foto": "fotos/trabajo-5.jpg", "titulo": "CCTV en conjunto residencial", "lugar": "Acacías, Meta" },
+    { "foto": "fotos/trabajo-6.jpg", "titulo": "Página web para restaurante", "lugar": "Emprendimiento local" }
+  ],
+
+  "testimonios": [
+    {
+      "ejemplo": true,
+      "texto": "Instalaron las cámaras en mi negocio en una sola mañana y me enseñaron a verlas desde el celular. Muy puntuales y ordenados.",
+      "nombre": "Carolina M.",
+      "detalle": "Tienda de ropa · Villavicencio"
+    },
+    {
+      "ejemplo": true,
+      "texto": "En la finca no teníamos señal. Con el internet satelital que nos instalaron ya podemos trabajar y hacer videollamadas sin problema.",
+      "nombre": "Jorge R.",
+      "detalle": "Finca ganadera · Puerto López"
+    },
+    {
+      "ejemplo": true,
+      "texto": "Nos asesoraron con los paneles solares según nuestro consumo real. La factura de energía bajó bastante desde el primer mes.",
+      "nombre": "Luz P.",
+      "detalle": "Panadería · Acacías"
+    }
+  ],
+
+  "preguntas": [
+    {
+      "pregunta": "¿En qué zonas prestan servicio?",
+      "respuesta": "Atendemos Villavicencio y municipios cercanos del Meta como Acacías, Restrepo, Cumaral, Guamal y Puerto López. Para zonas rurales o más alejadas coordinamos la visita y le informamos el costo de desplazamiento antes de ir."
+    },
+    {
+      "pregunta": "¿Los trabajos tienen garantía?",
+      "respuesta": "Sí. Todas nuestras instalaciones tienen garantía sobre la mano de obra, y los equipos cuentan con la garantía del fabricante. Los términos exactos quedan por escrito en su cotización."
+    },
+    {
+      "pregunta": "¿Cuánto tiempo tarda una instalación?",
+      "respuesta": "Depende del proyecto: una instalación de cámaras para hogar o local suele quedar lista en 1 día, el internet satelital en 1 jornada y un sistema solar entre 2 y 5 días. Una página web se entrega normalmente entre 1 y 3 semanas."
+    },
+    {
+      "pregunta": "¿Qué formas de pago aceptan?",
+      "respuesta": "Recibimos efectivo, transferencia bancaria, Nequi y Daviplata. En proyectos grandes manejamos un anticipo y el saldo contra entrega del trabajo terminado."
+    },
+    {
+      "pregunta": "¿La visita técnica y la cotización tienen costo?",
+      "respuesta": "La cotización es gratuita. En Villavicencio la visita técnica para evaluar su proyecto no tiene costo; fuera de la ciudad puede aplicar un valor de desplazamiento que le informamos con anticipación."
+    },
+    {
+      "pregunta": "¿Ofrecen soporte después de la instalación?",
+      "respuesta": "Claro que sí. Le acompañamos después de la entrega con soporte por WhatsApp, visitas de mantenimiento y asistencia remota cuando el servicio lo permite."
+    }
+  ]
+}

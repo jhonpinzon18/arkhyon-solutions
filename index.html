@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARKHYON Solutions | Soluciones tecnológicas en Villavicencio, Meta</title>
+  <meta name="description" content="ARKHYON Solutions: seguridad informática, cámaras de seguridad, internet satelital, paneles solares y páginas web en Villavicencio y el Meta. Cotice por WhatsApp.">
+
+  <!-- Fuentes e íconos por CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header class="header">
+    <div class="container">
+      <a href="#inicio" class="logo">ARKHYON <span>Solutions</span></a>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#trabajos">Trabajos</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Solo aparece si no se pudo leer data/config.json -->
+  <p class="aviso-datos" id="avisoDatos" hidden>No pudimos cargar todo el contenido. Escríbanos por WhatsApp y con gusto le atendemos.</p>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div>
+          <span class="eyebrow">Villavicencio · Meta · Colombia</span>
+          <h1>Tecnología confiable, <em>instalada por expertos</em> y con respaldo real</h1>
+          <p class="lead">
+            Protegemos, conectamos y energizamos su hogar o negocio con soluciones tecnológicas a la medida
+            en Villavicencio y los municipios del Meta. Asesoría honesta, instalación profesional y soporte cuando lo necesite.
+          </p>
+          <div class="hero-actions">
+            <a href="#contacto" class="btn btn-primary"><i class="fa-solid fa-file-signature"></i> Solicitar cotización</a>
+            <a href="#servicios" class="btn btn-outline">Ver servicios</a>
+          </div>
+          <!-- Cifras de ejemplo: ajústelas a sus datos reales -->
+          <div class="hero-stats">
+            <div><strong>+150</strong><span>Proyectos realizados</span></div>
+            <div><strong>24 h</strong><span>Tiempo de respuesta</span></div>
+            <div><strong>100%</strong><span>Trabajos con garantía</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Todo en un solo aliado tecnológico</h3>
+          <ul>
+            <li><i class="fa-solid fa-shield-halved"></i> Seguridad informática y soporte</li>
+            <li><i class="fa-solid fa-video"></i> Cámaras de seguridad CCTV e IP</li>
+            <li><i class="fa-solid fa-satellite-dish"></i> Internet satelital rural</li>
+            <li><i class="fa-solid fa-solar-panel"></i> Energía solar</li>
+            <li><i class="fa-solid fa-code"></i> Páginas web profesionales</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICIOS ===================== -->
+    <section id="servicios">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Servicios</span>
+          <h2>Soluciones tecnológicas para hogares, negocios y empresas</h2>
+          <p>Elija el servicio que necesita y cotice en minutos por WhatsApp. Visitamos su sitio, evaluamos y le entregamos una propuesta clara.</p>
+        </div>
+
+        <!-- Textos y precios: data/config.json > "servicios" -->
+        <div class="services-grid" id="listaServicios"></div>
+      </div>
+    </section>
+
+    <!-- ===================== NOSOTROS ===================== -->
+    <section class="section-soft" id="nosotros">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <span class="eyebrow">Nosotros</span>
+          <h2>Su aliado tecnológico en el Meta</h2>
+          <p>
+            En <strong>ARKHYON Solutions</strong> somos un equipo de técnicos y profesionales en tecnología con sede en Villavicencio.
+            Acompañamos a hogares, pequeños negocios y empresas en la protección de su información, la seguridad de sus espacios,
+            la conectividad y el ahorro de energía.
+          </p>
+          <p>
+            Trabajamos con equipos de marcas reconocidas, explicamos cada propuesta con claridad y respondemos
+            por lo que instalamos, porque sabemos que su tranquilidad depende de que todo funcione.
+          </p>
+          <div class="mission">
+            <h3>Nuestra misión</h3>
+            <p>Llevar soluciones tecnológicas confiables y accesibles a cada rincón del Meta, con servicio cercano, trabajo bien hecho y respaldo permanente.</p>
+          </div>
+        </div>
+
+        <div class="advantages">
+          <div class="advantage reveal">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Atención rápida</h3>
+            <p>Respondemos su solicitud el mismo día y agendamos la visita técnica a su conveniencia.</p>
+          </div>
+          <div class="advantage reveal">
+            <i class="fa-solid fa-user-gear"></i>
+            <h3>Técnicos capacitados</h3>
+            <p>Personal con formación y experiencia en redes, seguridad electrónica y energía solar.</p>
+          </div>
+          <div class="advantage reveal">
+            <i class="fa-solid fa-award"></i>
+            <h3>Garantía</h3>
+            <p>Todos nuestros trabajos e instalaciones cuentan con garantía por escrito.</p>
+          </div>
+          <div class="advantage reveal">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <h3>Cobertura en el Meta</h3>
+            <p>Villavicencio, Acacías, Restrepo, Cumaral, Puerto López y municipios cercanos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALERÍA DE TRABAJOS ===================== -->
+    <section id="trabajos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Trabajos realizados</span>
+          <h2>Proyectos que hablan por nosotros</h2>
+          <p>Algunas de las instalaciones y soluciones que hemos entregado a nuestros clientes.</p>
+        </div>
+
+        <!-- Guarde sus fotos en la carpeta "fotos"; nombres y pies de foto: data/config.json > "trabajos" -->
+        <div class="gallery-grid" id="listaTrabajos"></div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIOS ===================== -->
+    <section class="section-soft" id="testimonios">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Testimonios</span>
+          <h2>Lo que dicen nuestros clientes</h2>
+          <p>La confianza de nuestros clientes es nuestro mejor respaldo.</p>
+        </div>
+
+        <!-- Testimonios de ejemplo: reemplácelos en data/config.json > "testimonios" y ponga "ejemplo": false -->
+        <div class="testimonials-grid" id="listaTestimonios"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PREGUNTAS FRECUENTES ===================== -->
+    <section id="preguntas">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2>Resolvemos sus dudas</h2>
+          <p>Si no encuentra su respuesta, escríbanos por WhatsApp y con gusto le atendemos.</p>
+        </div>
+
+        <div class="faq-list" id="listaPreguntas"></div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <section class="section-soft" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow" style="color: var(--accent);">Contacto</span>
+          <h2>Hablemos de su proyecto</h2>
+          <p>Cuéntenos qué necesita y le enviaremos una cotización sin compromiso. Respondemos el mismo día.</p>
+          <ul class="contact-list">
+            <li>
+              <i class="fa-brands fa-whatsapp"></i>
+              <div><small>WhatsApp</small><a href="https://wa.me/573225241606" data-enlace="whatsapp" data-campo="whatsappVisible" target="_blank" rel="noopener">+57 322 524 1606</a></div>
+            </li>
+            <li>
+              <i class="fa-regular fa-envelope"></i>
+              <div><small>Correo</small><a href="mailto:contacto@arkhyonsolutions.com" data-enlace="correo" data-campo="correo">contacto@arkhyonsolutions.com</a></div>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <div><small>Ubicación</small><span data-campo="ubicacion">Villavicencio, Meta, Colombia</span></div>
+            </li>
+            <li>
+              <i class="fa-regular fa-clock"></i>
+              <div><small>Horario</small><span data-campo="horario">Lunes a sábado · 7:00 a. m. – 6:00 p. m.</span></div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="quoteForm" novalidate>
+          <h3>Solicite su cotización</h3>
+          <p>Complete el formulario y se abrirá WhatsApp con su mensaje listo para enviar.</p>
+          <div class="form-row">
+            <div class="field">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Su nombre completo" autocomplete="name" required>
+              <span class="error">Por favor escriba su nombre.</span>
+            </div>
+            <div class="field">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="300 123 4567" autocomplete="tel" required>
+              <span class="error">Escriba un número de teléfono válido.</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="servicio">Servicio de interés</label>
+            <select id="servicio" name="servicio" required>
+              <option value="">Seleccione un servicio</option>
+            </select>
+            <span class="error">Seleccione el servicio que le interesa.</span>
+          </div>
+          <div class="field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Cuéntenos brevemente qué necesita, dónde y para cuándo"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%"><i class="fa-brands fa-whatsapp"></i> Enviar por WhatsApp</button>
+          <p class="form-note">Sus datos solo se usan para responder su solicitud.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== PIE DE PÁGINA ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#inicio" class="logo">ARKHYON <span>Solutions</span></a>
+          <p>Soluciones tecnológicas confiables para hogares, negocios y empresas en Villavicencio y el Meta.</p>
+          <!-- Enlaces de redes: data/config.json > "empresa" -->
+          <div class="socials">
+            <a href="#" data-enlace="instagram" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" data-enlace="facebook" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://wa.me/573225241606" data-enlace="whatsapp" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#servicios">Seguridad informática</a></li>
+            <li><a href="#servicios">Cámaras de seguridad</a></li>
+            <li><a href="#servicios">Internet satelital</a></li>
+            <li><a href="#servicios">Paneles solares</a></li>
+            <li><a href="#servicios">Páginas web</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="https://wa.me/573225241606" data-enlace="whatsapp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>&nbsp; <span data-campo="whatsappVisible">+57 322 524 1606</span></a></li>
+            <li><a href="mailto:contacto@arkhyonsolutions.com" data-enlace="correo"><i class="fa-regular fa-envelope"></i>&nbsp; <span data-campo="correo">contacto@arkhyonsolutions.com</span></a></li>
+            <li><i class="fa-solid fa-location-dot"></i>&nbsp; <span data-campo="ubicacion">Villavicencio, Meta, Colombia</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> ARKHYON Solutions. Todos los derechos reservados.</span>
+        <span>Villavicencio · Meta · Colombia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a class="wa-float" id="waFlotante" data-wa="Hola ARKHYON, quiero información sobre sus servicios" href="https://wa.me/573225241606" target="_blank" rel="noopener" aria-label="Escríbanos por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
