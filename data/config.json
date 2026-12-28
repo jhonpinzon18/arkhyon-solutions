@@ -4,13 +4,14 @@
     "whatsapp": "573225241606",
     "whatsappVisible": "+57 322 524 1606",
     "mensajeGeneral": "Hola ARKHYON, quiero información sobre sus servicios",
-    "correo": "contacto@arkhyonsolutions.com",
+    "correo": "jhonpinzonr68@gmail.com",
     "ubicacion": "Villavicencio, Meta, Colombia",
     "horario": "Lunes a sábado · 7:00 a. m. – 6:00 p. m.",
     "instagram": "#",
-    "facebook": "#"
+    "facebook": "#",
+    "nequi": "@3225241606",
+    "enlacePago": ""
   },
-
   "servicios": [
     {
       "icono": "fa-solid fa-shield-halved",
@@ -48,16 +49,38 @@
       "mensaje": "Hola ARKHYON, quiero cotizar una página web"
     }
   ],
-
   "trabajos": [
-    { "foto": "fotos/trabajo-1.jpg", "titulo": "Cámaras IP en local comercial", "lugar": "Villavicencio · Centro" },
-    { "foto": "fotos/trabajo-2.jpg", "titulo": "Sistema solar residencial", "lugar": "Restrepo, Meta" },
-    { "foto": "fotos/trabajo-3.jpg", "titulo": "Internet satelital en finca", "lugar": "Puerto López, Meta" },
-    { "foto": "fotos/trabajo-4.jpg", "titulo": "Mantenimiento de equipos", "lugar": "Oficina contable · Villavicencio" },
-    { "foto": "fotos/trabajo-5.jpg", "titulo": "CCTV en conjunto residencial", "lugar": "Acacías, Meta" },
-    { "foto": "fotos/trabajo-6.jpg", "titulo": "Página web para restaurante", "lugar": "Emprendimiento local" }
+    {
+      "foto": "fotos/trabajo-1.svg",
+      "titulo": "Cámaras de seguridad",
+      "lugar": "Para locales y hogares"
+    },
+    {
+      "foto": "fotos/trabajo-2.svg",
+      "titulo": "Energía solar",
+      "lugar": "Sistemas residenciales"
+    },
+    {
+      "foto": "fotos/trabajo-3.svg",
+      "titulo": "Internet satelital",
+      "lugar": "Fincas y zonas rurales"
+    },
+    {
+      "foto": "fotos/trabajo-4.svg",
+      "titulo": "Mantenimiento de equipos",
+      "lugar": "Soporte para oficinas"
+    },
+    {
+      "foto": "fotos/trabajo-5.svg",
+      "titulo": "CCTV y monitoreo",
+      "lugar": "Vea desde su celular"
+    },
+    {
+      "foto": "fotos/trabajo-6.svg",
+      "titulo": "Páginas web",
+      "lugar": "Para negocios locales"
+    }
   ],
-
   "testimonios": [
     {
       "ejemplo": true,
@@ -78,7 +101,6 @@
       "detalle": "Panadería · Acacías"
     }
   ],
-
   "preguntas": [
     {
       "pregunta": "¿En qué zonas prestan servicio?",
@@ -94,7 +116,7 @@
     },
     {
       "pregunta": "¿Qué formas de pago aceptan?",
-      "respuesta": "Recibimos efectivo, transferencia bancaria, Nequi y Daviplata. En proyectos grandes manejamos un anticipo y el saldo contra entrega del trabajo terminado."
+      "respuesta": "Recibimos efectivo, transferencia bancaria y Nequi con nuestra llave @3225241606 (vea la sección Pagos). En proyectos grandes manejamos un anticipo y el saldo contra entrega del trabajo terminado."
     },
     {
       "pregunta": "¿La visita técnica y la cotización tienen costo?",

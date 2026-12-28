@@ -66,6 +66,11 @@ function mostrarContenido({ empresa, servicios, trabajos, testimonios, preguntas
   $$("[data-campo]").forEach((el) => { el.textContent = empresa[el.dataset.campo]; });
   $$("[data-enlace]").forEach((el) => { el.href = enlaces[el.dataset.enlace]; });
   $("#waFlotante").dataset.wa = empresa.mensajeGeneral;
+
+  if (empresa.enlacePago) {
+    $("#pagoEnLinea").href = empresa.enlacePago;
+    $("#pagoEnLinea").hidden = false;
+  }
 }
 
 /* ===== WhatsApp ===== */
@@ -105,6 +110,19 @@ function activarFormulario(numero) {
 
   form.querySelectorAll("input, select").forEach((campo) =>
     campo.addEventListener("input", () => campo.closest(".field").classList.remove("invalid")));
+}
+
+/* ===== Pago con llave Nequi ===== */
+function activarCopiarLlave() {
+  const boton = $("#copiarLlave");
+  boton.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText($('[data-campo="nequi"]').textContent);
+      boton.textContent = "Llave copiada";
+    } catch {
+      boton.textContent = "Cópiela manualmente";
+    }
+  });
 }
 
 /* ===== Interfaz ===== */
@@ -184,6 +202,7 @@ async function iniciar() {
   activarBotonesWhatsApp(numero);
   activarFormulario(numero);
   activarMenu();
+  activarCopiarLlave();
   activarGaleria();
   activarPreguntas();
   activarAnimaciones();

@@ -28,6 +28,7 @@
           <li><a href="#trabajos">Trabajos</a></li>
           <li><a href="#testimonios">Testimonios</a></li>
           <li><a href="#preguntas">Preguntas</a></li>
+          <li><a href="#pagos">Pagos</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
       </nav>
@@ -57,7 +58,7 @@
           </div>
           <!-- Cifras de ejemplo: ajústelas a sus datos reales -->
           <div class="hero-stats">
-            <div><strong>+150</strong><span>Proyectos realizados</span></div>
+            <div><strong>+10</strong><span>Proyectos realizados</span></div>
             <div><strong>24 h</strong><span>Tiempo de respuesta</span></div>
             <div><strong>100%</strong><span>Trabajos con garantía</span></div>
           </div>
@@ -140,8 +141,8 @@
       <div class="container">
         <div class="section-head reveal">
           <span class="eyebrow">Trabajos realizados</span>
-          <h2>Proyectos que hablan por nosotros</h2>
-          <p>Algunas de las instalaciones y soluciones que hemos entregado a nuestros clientes.</p>
+          <h2>Trabajos que realizamos</h2>
+          <p>Instalaciones y soluciones que podemos hacer por usted. Imágenes ilustrativas.</p>
         </div>
 
         <!-- Guarde sus fotos en la carpeta "fotos"; nombres y pies de foto: data/config.json > "trabajos" -->
@@ -176,6 +177,34 @@
       </div>
     </section>
 
+    <!-- ===================== PAGOS ===================== -->
+    <section id="pagos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Pagos</span>
+          <h2>Pague con Nequi</h2>
+          <p>Pague solo después de acordar el valor de su cotización con nosotros.</p>
+        </div>
+
+        <div class="pay-card reveal">
+          <ol>
+            <li>Abra Nequi y elija enviar plata con llave.</li>
+            <li>Escriba nuestra llave y el valor acordado.</li>
+            <li>Verifique el nombre del destinatario antes de confirmar.</li>
+            <li>Envíenos el comprobante por WhatsApp.</li>
+          </ol>
+          <div class="pay-key">
+            <small>Llave Nequi</small>
+            <strong data-campo="nequi">@3225241606</strong>
+            <button type="button" class="btn btn-primary" id="copiarLlave">Copiar llave</button>
+          </div>
+          <a class="btn btn-whatsapp" data-wa="Hola ARKHYON, ya hice el pago por Nequi. Envío el comprobante."><i class="fa-brands fa-whatsapp"></i> Enviar comprobante</a>
+          <!-- Aparece cuando pegue su enlace en data/config.json > "empresa" > "enlacePago" -->
+          <a class="btn btn-primary" id="pagoEnLinea" target="_blank" rel="noopener" hidden>Pagar en línea</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ===================== CONTACTO ===================== -->
     <section class="section-soft" id="contacto">
       <div class="container contact-grid">
@@ -190,7 +219,7 @@
             </li>
             <li>
               <i class="fa-regular fa-envelope"></i>
-              <div><small>Correo</small><a href="mailto:contacto@arkhyonsolutions.com" data-enlace="correo" data-campo="correo">contacto@arkhyonsolutions.com</a></div>
+              <div><small>Correo</small><a href="mailto:jhonpinzonr68@gmail.com" data-enlace="correo" data-campo="correo">jhonpinzonr68@gmail.com</a></div>
             </li>
             <li>
               <i class="fa-solid fa-location-dot"></i>
@@ -264,7 +293,7 @@
           <h4>Contacto</h4>
           <ul>
             <li><a href="https://wa.me/573225241606" data-enlace="whatsapp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>&nbsp; <span data-campo="whatsappVisible">+57 322 524 1606</span></a></li>
-            <li><a href="mailto:contacto@arkhyonsolutions.com" data-enlace="correo"><i class="fa-regular fa-envelope"></i>&nbsp; <span data-campo="correo">contacto@arkhyonsolutions.com</span></a></li>
+            <li><a href="mailto:jhonpinzonr68@gmail.com" data-enlace="correo"><i class="fa-regular fa-envelope"></i>&nbsp; <span data-campo="correo">jhonpinzonr68@gmail.com</span></a></li>
             <li><i class="fa-solid fa-location-dot"></i>&nbsp; <span data-campo="ubicacion">Villavicencio, Meta, Colombia</span></li>
           </ul>
         </div>
