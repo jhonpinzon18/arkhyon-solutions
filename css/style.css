@@ -299,16 +299,18 @@ section { padding: 96px 0; }
   .service-card, .service-card:nth-child(4) { grid-column: auto; }
   .service-card:nth-child(5) { grid-column: 1 / -1; max-width: 560px; justify-self: center; width: 100%; }
 }
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .menu-toggle { display: block; }
   .nav {
     position: fixed; top: var(--header-h); left: 0; right: 0; background: var(--navy-900);
     max-height: 0; overflow: hidden; transition: max-height .3s ease;
   }
-  .nav.open { max-height: 480px; border-bottom: 1px solid rgba(255,255,255,.08); }
+  .nav.open { max-height: calc(100vh - var(--header-h)); overflow-y: auto; border-bottom: 1px solid rgba(255,255,255,.08); }
   .nav ul { flex-direction: column; gap: 0; padding: 8px 0 16px; }
   .nav a { display: block; padding: 14px 4%; }
   .nav a::after { display: none; }
+}
+@media (max-width: 900px) {
   .hero .container, .about-grid, .contact-grid { grid-template-columns: 1fr; }
   .hero-card { display: none; }
   .gallery-grid, .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
